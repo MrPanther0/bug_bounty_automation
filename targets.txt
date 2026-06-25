@@ -1,0 +1,7 @@
+# Bug Bounty Targets
+# Add one domain per line. Lines starting with # are ignored.
+# Only target domains you are authorised to test.
+#
+# Examples (replace with your actual in-scope targets):
+# example.com
+# anothertarget.com
